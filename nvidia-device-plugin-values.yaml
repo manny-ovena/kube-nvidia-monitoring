@@ -1,0 +1,4 @@
+# This setup does not install Node Feature Discovery, whose labels are part of
+# the chart's default affinity rules.
+affinity: null
+runtimeClassName: nvidia
