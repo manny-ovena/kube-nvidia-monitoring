@@ -1,0 +1,6 @@
+apiVersion: v2
+name: llama-server
+description: Deploys llama.cpp with a GPU and a local GGUF model.
+type: application
+version: 0.1.0
+appVersion: server-cuda13

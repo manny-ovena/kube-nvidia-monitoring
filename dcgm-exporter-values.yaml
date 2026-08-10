@@ -1,0 +1,9 @@
+runtimeClassName: nvidia
+
+serviceMonitor:
+  enabled: true
+
+kubernetes:
+  enablePodLabels: true
+  podLabelAllowlistRegex:
+    - "^app$"
